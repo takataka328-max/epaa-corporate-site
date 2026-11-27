@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 440 120" role="img" aria-labelledby="title desc">
+  <title id="title">EPAA</title>
+  <desc id="desc">EPAA layered platform logo</desc>
+  <g transform="translate(4 12)">
+    <path d="M88 0 176 34 88 68 0 34Z" fill="none" stroke="#1B322E" stroke-width="6"/>
+    <path d="m0 42 88-34 88 34-88 34Z" fill="#4D8C3D"/>
+    <path d="m0 66 88-34 88 34-88 34Z" fill="#074225"/>
+  </g>
+  <text x="208" y="84" fill="#1B322E" font-family="Arial, Helvetica, sans-serif" font-size="72" font-weight="700" letter-spacing="-3">EPAA</text>
+</svg>

@@ -1,0 +1,268 @@
+:root {
+  --ink: #1b322e;
+  --ink-soft: #29443f;
+  --muted: #667a74;
+  --page: #f3f6f3;
+  --panel: #ffffff;
+  --panel-alt: #f0f4f0;
+  --deep: #074225;
+  --deep-2: #1b322e;
+  --line: rgba(27, 50, 46, 0.17);
+  --line-soft: rgba(27, 50, 46, 0.1);
+  --accent: #4d8c3d;
+  --accent-dark: #376d2f;
+  --gold: #4d8c3d;
+  --shadow: 0 24px 70px rgba(7, 66, 37, 0.12);
+}
+
+body {
+  background: var(--page);
+  color: var(--ink);
+}
+
+.site-header {
+  background: rgba(243, 246, 243, 0.9);
+  border-bottom-color: var(--line-soft);
+}
+
+.brand {
+  gap: 10px;
+  color: var(--ink);
+}
+
+.brand-logo {
+  display: block;
+  width: 74px;
+  height: auto;
+}
+
+.brand-name {
+  padding-left: 10px;
+  border-left: 1px solid var(--line);
+  color: var(--muted);
+  font-size: 0.72rem;
+  letter-spacing: 0.08em;
+}
+
+.site-nav {
+  color: var(--ink-soft);
+}
+
+.site-nav a:hover,
+.site-nav a:focus-visible {
+  color: var(--accent-dark);
+}
+
+.hero,
+.product-hero {
+  background: var(--panel-alt);
+}
+
+.hero-logo {
+  display: block;
+  width: min(250px, 58vw);
+  margin: 0 auto 26px;
+}
+
+.eyebrow,
+.corporate-service-points span,
+.problem-grid article > span,
+.flow-number,
+.feature-accordion-number,
+.story-outcomes article > span {
+  color: var(--accent-dark);
+  letter-spacing: 0.08em;
+}
+
+.hero-statement,
+.hero-copy h1,
+.product-hero-content h1,
+.product-heading h2,
+.section-heading h2,
+.corporate-service-layout h2,
+.extension-layout h2,
+.product-cta h2 {
+  color: var(--ink);
+}
+
+.button-primary {
+  background: var(--deep);
+  border-radius: 5px;
+}
+
+.button-primary:hover,
+.button-primary:focus-visible {
+  background: var(--accent-dark);
+}
+
+.button-link {
+  color: var(--accent-dark);
+}
+
+.hero-visual,
+.corporate-service-layout,
+.contact-box,
+.product-cta {
+  border-color: var(--line);
+}
+
+.hero-visual {
+  border-radius: 18px;
+  box-shadow: var(--shadow);
+}
+
+.corporate-service-layout,
+.contact-box,
+.feature-overview-grid article,
+.comparison-wrap,
+.story-screen {
+  border: 1px solid var(--line-soft);
+}
+
+.corporate-service-layout {
+  border-radius: 18px;
+}
+
+.corporate-service-points,
+.feature-list,
+.feature-accordion,
+.story-outcomes {
+  border-color: var(--line);
+}
+
+.corporate-service-points article,
+.feature-list article,
+.feature-accordion details,
+.story-outcomes article {
+  border-color: var(--line);
+}
+
+.philosophy,
+.product-cta {
+  background: var(--deep-2);
+}
+
+.philosophy,
+.product-cta,
+.philosophy h2,
+.philosophy h3,
+.product-cta h2 {
+  color: #fff;
+}
+
+.philosophy .eyebrow,
+.product-cta .eyebrow {
+  color: #a9c4b1;
+}
+
+.philosophy {
+  background: linear-gradient(135deg, #e6f1e7 0%, #f4f8f3 100%);
+  color: var(--ink);
+}
+
+.philosophy h2,
+.philosophy h3 {
+  color: var(--ink);
+}
+
+.philosophy .eyebrow {
+  color: var(--accent-dark);
+}
+
+.philosophy .section-heading p {
+  color: var(--ink-soft);
+}
+
+.philosophy-list article {
+  background: rgba(255, 255, 255, 0.72);
+  border-color: rgba(7, 66, 37, 0.13);
+  border-radius: 12px;
+}
+
+.philosophy-list span {
+  color: var(--accent-dark);
+}
+
+.philosophy-list p {
+  color: var(--muted);
+}
+
+.section-company,
+.section-news,
+.comparison-section {
+  background: var(--panel-alt);
+}
+
+.section-contact {
+  background: var(--page);
+}
+
+.status-label,
+.feature-status.available {
+  color: var(--deep);
+  background: #e6f0e6;
+  border-color: #bfd7bd;
+}
+
+.service-page .product-hero-media::after {
+  background: rgba(243, 246, 243, 0.72);
+}
+
+.service-page .product-hero-media {
+  opacity: 0.22;
+}
+
+.service-page .problem-section,
+.service-page .feature-section,
+.service-page .usecase-story-section {
+  background: var(--panel);
+}
+
+.service-page .relationship-map,
+.service-page .ai-trust,
+.service-page .extension-section {
+  border-color: var(--line);
+}
+
+.service-page .extension-section {
+  background: #e5efe7;
+}
+
+.service-page .product-cta {
+  background: var(--deep-2);
+}
+
+.service-page .mock-sidebar,
+.service-page .story-body aside {
+  background: var(--deep);
+}
+
+.service-page .ai-flow span:nth-child(5) {
+  background: var(--deep-2);
+}
+
+.service-page .feature-visual-connect span {
+  border-color: var(--accent-dark);
+}
+
+.service-page .feature-visual-connect span:nth-child(1),
+.service-page .feature-visual-connect::before,
+.service-page .feature-visual-connect::after,
+.service-page .story-tabs b:first-child {
+  background-color: var(--accent-dark);
+}
+
+@media (max-width: 640px) {
+  .brand-logo {
+    width: 68px;
+  }
+
+  .brand-name {
+    display: none;
+  }
+
+  .hero-logo {
+    width: min(210px, 68vw);
+    margin-bottom: 22px;
+  }
+}
